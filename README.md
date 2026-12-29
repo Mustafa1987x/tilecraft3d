@@ -4,11 +4,9 @@ Browser-based 3D tilemap and low-poly scene editor built with TypeScript, React,
 
 ![TileCraft 3D Sewer Scene](docs/sewer.png)
 
-## Gallery
+## Grand Dungeon Keep
 
-| Grand Dungeon Keep | Cyber Lab Reactor |
-| :---: | :---: |
-| ![Grand Dungeon Keep](docs/dungeon.png) | ![Cyber Lab Reactor](docs/scifi.png) |
+![Grand Dungeon Keep](docs/dungeon.png)
 
 ## What it does
 
